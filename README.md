@@ -53,6 +53,26 @@ These projects are part of my learning portfolio. Original source files and dash
 
 Completed project demonstrations are also featured on my [LinkedIn profile](https://www.linkedin.com/in/katakam-saketh/).
 
+### Analytics project details
+
+- **Customer Churn Analysis:** Transformed customer records in Power Query; created DAX measures, KPIs, slicers and an interactive retention dashboard. Compared churn by tenure, contract type, services and payment method. [LinkedIn project post](https://www.linkedin.com/feed/update/urn:li:activity:7487397463427973121/)
+- **Flipkart Laptop Sales / Price Analysis:** Collected product listings with Requests and Beautiful Soup, cleaned pricing and specification fields using Pandas, structured records in MySQL, and analyzed brand, processor, storage, price and discount patterns in Power BI. [LinkedIn project post](https://www.linkedin.com/feed/update/urn:li:activity:7487405000910950400/)
+- **House Price Prediction:** Standardized property-area units, prepared training and testing data, experimented with linear regression and regularization, and evaluated models with MAE, MSE, RMSE and R².
+- **Movie Review Data Analysis:** Cleaned missing and duplicate records and explored ratings using distributions, count plots, bar charts and correlation heatmaps.
+
+### Additional academic, development and simulation projects
+
+| Project / exercise | Tools | Work and learning |
+| --- | --- | --- |
+| IoT-Based Intelligent Wardrobe System (major academic project) | ESP32, DHT11, MQ135, PM2.5 sensor, Firebase, MIT App Inventor | Group project integrating environmental sensors, dehumidification, ventilation and mobile monitoring. Contributed circuit wiring, testing, power-supply troubleshooting and project documentation. |
+| SMS-Based Smart Notice Board (minor academic project) | Arduino, GSM | Display system for receiving and presenting messages via SMS. |
+| Movie Explorer & Review Management System | Python, FastAPI, Streamlit, Requests | Full-stack learning project connecting a Streamlit UI to CRUD REST API endpoints. |
+| Social Media Analytics | Power BI | Practice work in interactive reporting and visualization. |
+| Deloitte Data Analytics Job Simulation / Daikibo dashboard | Tableau, data analysis | Training simulation involving analysis and dashboard practice; not employment experience. |
+| J.P. Morgan Quantitative Research Job Simulation | Python, Pandas, statistical analysis | Natural gas pricing analysis, storage contract prototype, and credit risk/FICO score bucketing exercises; simulation, not employment or investment advice. |
+
+These additional projects are listed as learning and academic work until the original files are available for publication.
+
 ## Education and development
 
 - **B.E., Electronics & Communication Engineering** — Matrusri Engineering College, Osmania University (2022–2026)
