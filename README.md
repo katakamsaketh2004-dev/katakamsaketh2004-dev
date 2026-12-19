@@ -12,7 +12,13 @@ Hyderabad, India · B.E. Electronics & Communication Engineering (2026) · Open 
 
 I enjoy turning raw data into clean datasets, meaningful analyses and decision-ready dashboards. I graduated from Matrusri Engineering College (Osmania University) in 2026 and have hands-on training in Data Science with Generative AI at Innomatics Research Labs.
 
-My focus is on **SQL analysis, Python-based data preparation and EDA, Power BI reporting, and communicating findings clearly**. I'm looking for opportunities as a Data Analyst, BI Analyst, Reporting Analyst or Business Analyst.
+My focus is on **SQL analysis, Python-based data preparation and EDA, Power BI reporting, and communicating findings clearly**. I'm looking for opportunities as a Data Analyst, BI Analyst, Reporting Analyst, Business Analyst or Data Engineer.
+
+## Target roles
+
+- Data Analyst
+- BI Analyst
+- Data Engineer
 
 ## Technical toolkit
 
@@ -24,6 +30,10 @@ My focus is on **SQL analysis, Python-based data preparation and EDA, Power BI r
 | Data preparation | Data cleaning, validation, web scraping, CSV/JSON |
 | Development | Git, GitHub, Jupyter Notebook, VS Code |
 | Machine learning foundations | scikit-learn, regression, model evaluation |
+
+## Skills
+
+Python · Pandas · NumPy · SQL · Power BI · Tableau · Excel · EDA · Git
 
 ## Featured project
 
@@ -83,4 +93,4 @@ These additional projects are listed as learning and academic work until the ori
 
 ## Connect
 
-I'm open to entry-level Data Analyst, BI Analyst, Reporting Analyst and Business Analyst opportunities. For career opportunities, feedback or collaboration, please connect with me on [LinkedIn](https://www.linkedin.com/in/katakam-saketh/).
+I'm open to entry-level Data Analyst, BI Analyst, Reporting Analyst, Business Analyst and Data Engineer opportunities. For career opportunities, feedback or collaboration, please connect with me on [LinkedIn](https://www.linkedin.com/in/katakam-saketh/).
